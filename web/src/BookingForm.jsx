@@ -1,22 +1,22 @@
-import { useState } from 'react'
 import { barbers } from './barbers.js'
+import { useBookings } from './useBookings.js'
 
 const availableTimes = ['10:00', '12:00', '14:00']
 
 export default function BookingForm() {
-  const [booking, setBooking] = useState(null)
+  const { booking, isSaving, error, saveBooking } = useBookings()
 
   function handleSubmit(event) {
     event.preventDefault()
 
     const formData = new FormData(event.currentTarget)
-    const barber = barbers.find(
-      (item) => String(item.id) === formData.get('barberId'),
-    )
+    const barberId = formData.get('barberId')
+    const barber = barbers.find((item) => String(item.id) === barberId)
 
     if (!barber) return
 
-    setBooking({
+    saveBooking({
+      barberId,
       barberName: barber.name,
       date: formData.get('date'),
       time: formData.get('time'),
@@ -53,15 +53,21 @@ export default function BookingForm() {
           </select>
         </label>
 
-        <button type="submit" className="rounded-lg bg-amber-700 p-3 text-white sm:col-span-2">
-          تأكيد الحجز
+        <button
+          type="submit"
+          disabled={isSaving}
+          className="rounded-lg bg-amber-700 p-3 text-white disabled:opacity-60 sm:col-span-2"
+        >
+          {isSaving ? 'جاري حفظ الحجز…' : 'تأكيد الحجز'}
         </button>
       </form>
+
+      {error && <p role="alert" className="mt-4 text-red-700">{error}</p>}
 
       <div role="status">
         {booking && (
           <p className="mt-4 rounded-lg bg-green-50 p-3">
-            موعدك التجريبي مع {booking.barberName} يوم {booking.date} الساعة {booking.time}.
+            انحفظ موعدك مع {booking.barberName} يوم {booking.date} الساعة {booking.time}.
           </p>
         )}
       </div>
