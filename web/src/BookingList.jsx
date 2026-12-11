@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { listBookings } from './bookingsApi.js'
 
-export default function BookingList() {
+export default function BookingList({ barberId })  {
   const [bookings, setBookings] = useState(null)
   const [isLoading, setIsLoading] = useState(false)
   const [error, setError] = useState('')
@@ -11,8 +11,8 @@ export default function BookingList() {
     setError('')
 
     try {
-      setBookings(await listBookings())
-    } catch {
+const allBookings = await listBookings()
+setBookings(allBookings.filter((booking) => String(booking.barberId) === barberId))    } catch {
       setError('ما قدرنا نحمّل الحجوزات. جرّب مرة ثانية.')
     } finally {
       setIsLoading(false)

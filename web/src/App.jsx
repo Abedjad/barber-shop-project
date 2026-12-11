@@ -15,15 +15,26 @@ export default function App() {
         <>
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
             <p>الدخول التجريبي كـ{user.role === 'barber' ? 'حلّاق' : 'زبون'}</p>
-            <button type="button" onClick={logOut} className="rounded-lg border px-3 py-2">
+            <button
+              type="button"
+              onClick={logOut}
+              className="rounded-lg border px-3 py-2"
+            >
               تسجيل الخروج
             </button>
           </div>
 
-          <p className="mt-2 text-slate-600">احجز موعد حلاقتك بسهولة.</p>
-          <BarberList />
-          <BookingForm />
-          <BookingList />
+          {user.role === 'customer' && (
+            <>
+              <p className="mt-2 text-slate-600">احجز موعد حلاقتك بسهولة.</p>
+              <BarberList />
+              <BookingForm />
+            </>
+          )}
+
+          {user.role === 'barber' && (
+            <BookingList barberId={user.barberId} />
+          )}
         </>
       ) : (
         <LoginForm onLogin={logIn} />
