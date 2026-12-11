@@ -1,7 +1,5 @@
-const barbers = [
-  { id: 1, name: 'أحمد' },
-  { id: 2, name: 'عمر' },
-]
+import { barbers } from './barbers.js'
+
 
 
 export default function BarberList() {
