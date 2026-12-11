@@ -1,4 +1,5 @@
 import BarberList from './BarberList.jsx'
+import BookingForm from './BookingForm.jsx'
 
 
 export default function App() {
@@ -9,6 +10,7 @@ export default function App() {
       <p className="mt-3">احجز موعد حلاقتك بسهولة.</p>
 
       <BarberList/>
+      <BookingForm />
 
     </main>
   )
