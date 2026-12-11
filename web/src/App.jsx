@@ -1,5 +1,6 @@
 import BarberList from './BarberList.jsx'
 import BookingForm from './BookingForm.jsx'
+import BookingList from "./BookingList.jsx";
 
 
 export default function App() {
@@ -11,6 +12,8 @@ export default function App() {
 
       <BarberList/>
       <BookingForm />
+      <BookingList />
+
 
     </main>
   )
