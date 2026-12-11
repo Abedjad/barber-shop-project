@@ -17,3 +17,22 @@ export async function createBooking(booking) {
 
     return response.json()
 }
+
+
+export async function listBookings() {
+    const url = import.meta.env.VITE_BOOKINGS_URL
+
+    if (!url) {
+        throw new Error('رابط خدمة الحجوزات غير مضاف.')
+    }
+
+    const response = await fetch(url)
+
+    if (!response.ok) {
+        throw new Error('تعذّر تحميل الحجوزات.')
+    }
+
+    return response.json()
+}
+
+
