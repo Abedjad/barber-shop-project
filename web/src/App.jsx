@@ -8,7 +8,7 @@ export default function App() {
   const { user, logIn, logOut } = useAuth()
 
   return (
-    <main lang="ar" dir="rtl" className="mx-auto max-w-xl px-4 py-10">
+    <main lang="ar" dir="rtl" className="mx-auto max-w-3xl px-4 py-10">
       <h1 className="text-4xl font-bold text-amber-700">صالون أبو تدريجة حلاقة بتجيب نتيجة </h1>
 
       {user ? (
