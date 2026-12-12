@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Barb barbershop icon">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#171717"/>
+  <g fill="none" stroke="#E7B84B" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(12 12) scale(1.67)">
+    <circle cx="6" cy="6" r="3" stroke-width="2.3"/>
+    <path d="M8.12 8.12 12 12" stroke-width="2.3"/>
+    <path d="M20 4 8.12 15.88" stroke-width="2.3"/>
+    <circle cx="6" cy="18" r="3" stroke-width="2.3"/>
+    <path d="M14.8 14.8 20 20" stroke-width="2.3"/>
+  </g>
+</svg>
