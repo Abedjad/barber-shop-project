@@ -9,12 +9,12 @@ export default function LoginForm({ onLogin }) {
     const fields = new FormData(event.currentTarget)
     const success = onLogin(fields.get('email'), fields.get('password'))
 
-    setError(success ? '' : 'تأكد من البريد وكلمة المرور التجريبية.')
+    setError(success ? '' : 'تأكد من البريد وكلمة المرور .')
   }
 
   return (
     <form onSubmit={handleSubmit} className="mt-6 grid max-w-sm gap-4">
-      <h2 className="text-xl font-semibold">تسجيل الدخول التجريبي</h2>
+      <h2 className="text-xl font-semibold">تسجيل الدخول </h2>
 
       <label className="grid gap-1">
         البريد الإلكتروني

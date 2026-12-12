@@ -25,7 +25,7 @@ export default function BookingForm() {
 
   return (
     <section className="mt-8">
-      <h2 className="mb-3 text-xl font-semibold">اختار موعد الحلاقة</h2>
+      <h2 className="mb-3 text-xl font-semibold">احجز موعدك</h2>
 
       <form onSubmit={handleSubmit} className="grid gap-4 sm:grid-cols-2">
         <label className="grid gap-1 sm:col-span-2">
