@@ -6,7 +6,7 @@ A university front-end project for booking haircut appointments. Customers choos
 
 ## Live demo
 
-[افتح صالون أبو تدريج](https://najah-barber-shop.vercel.app/)
+[افتح صالون أبو تدريجة](https://najah-barber-shop.vercel.app/)
 
 ### Demo accounts
 
