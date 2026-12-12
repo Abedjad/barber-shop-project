@@ -35,4 +35,19 @@ export async function listBookings() {
     return response.json()
 }
 
+export async function deleteBooking(id) {
+  const url = import.meta.env.VITE_BOOKINGS_URL
+
+  if (!url) {
+    throw new Error('رابط خدمة الحجوزات غير مضاف.')
+  }
+
+  const bookingUrl = `${url.replace(/\/+$/, '')}/${encodeURIComponent(id)}`
+  const response = await fetch(bookingUrl, { method: 'DELETE' })
+
+  if (!response.ok) {
+    throw new Error('تعذّر إلغاء الحجز.')
+  }
+}
+
 
