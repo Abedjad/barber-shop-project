@@ -47,4 +47,4 @@ Open the local URL printed in the terminal.
 
 ## Team
 
-Built by عبد and يوسف using GitHub branches and pull requests.
+Built by Abd Jadallah and Yousef Jadaa using GitHub branches and pull requests.
