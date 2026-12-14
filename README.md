@@ -15,7 +15,7 @@ A university front-end project for booking haircut appointments. Customers choos
 | Customer | `customer@example.com` | `demo123` |
 | Barber | `barber@example.com` | `demo123` |
 
-1. Sign in as the customer and book an appointment with **عبد**.
+1. Sign in as the customer and book an appointment with **يوسف** or **عبد**.
 2. Sign out and sign in as the barber. Select **عرض الحجوزات** to see the appointment.
 3. Select **إلغاء الحجز** to cancel the test appointment.
 
